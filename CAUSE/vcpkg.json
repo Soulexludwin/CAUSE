@@ -1,0 +1,5 @@
+{
+  "name": "cause",
+  "version": "0.1.0",
+  "dependencies": ["opencv4", "dlib", "nlohmann-json", "portaudio"]
+}

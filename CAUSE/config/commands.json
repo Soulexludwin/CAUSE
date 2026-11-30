@@ -1,0 +1,14 @@
+{
+  "mode_dictation": "ditar",
+  "mode_command": "comando",
+  "commands": [
+    { "phrase": "abrir bloco de notas", "action": "launch",   "target": "kate" },
+    { "phrase": "abrir calculadora",    "action": "launch",   "target": "kcalc" },
+    { "phrase": "abrir navegador",      "action": "launch",   "target": "xdg-open https://" },
+    { "phrase": "copiar",               "action": "shortcut", "keys": ["CTRL", "C"] },
+    { "phrase": "colar",                "action": "shortcut", "keys": ["CTRL", "V"] },
+    { "phrase": "desfazer",             "action": "shortcut", "keys": ["CTRL", "Z"] },
+    { "phrase": "enter",                "action": "shortcut", "keys": ["ENTER"] },
+    { "phrase": "pausar controle",      "action": "function", "target": "toggle_mouse" }
+  ]
+}

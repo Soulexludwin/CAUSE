@@ -1,0 +1,19 @@
+{
+  "camera_index": 0,
+  "mirror": true,
+  "landmark_model": "models/shape_predictor_68_face_landmarks.dat",
+  "pointer_source": "nose",
+  "pointer": {
+    "dead_zone": 0.06,
+    "max_speed_px": 25.0,
+    "smoothing_alpha": 0.35,
+    "neutral_scale_px": 40.0
+  },
+  "blink": { "ear_closed": 0.20, "ear_open": 0.25, "min_ms": 350 },
+  "mouth": { "mar_open": 0.45, "mar_close": 0.30 },
+  "voice": {
+    "enabled": true,
+    "model_path": "models/vosk-model-small-pt-0.3",
+    "sample_rate": 16000
+  }
+}
